@@ -1,0 +1,27 @@
+{
+  "required": true,
+  "minVersion": "0.8",
+  "package": "com.milk.anvilplus.mixin",
+  "compatibilityLevel": "JAVA_21",
+  "mixins": [
+    "PlanetServerAccess",
+    "GravityAmuletMixin",
+    "PlanetContactMixin",
+    "ResourceSearchMixin",
+    "ResourceScaleMixin",
+    "OverworldPortalMixin"
+  ],
+  "client": [
+    "CannonItemRendererMixin",
+    "ResourceSearchScreenMixin",
+    "PlanetSolarMixin",
+    "PlanetOrbitalRingMixin",
+    "PlanetMunSurfaceRendererMixin",
+    "PlanetMunSkyEventListenerMixin",
+    "PlanetMunSodiumShadersMixin"
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  }
+}
+

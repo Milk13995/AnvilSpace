@@ -1,0 +1,10 @@
+{
+  "variants": {
+    "covered=false": {
+      "model": "anvil_plus:block/frosted_deepslate"
+    },
+    "covered=true": {
+      "model": "anvil_plus:block/frosted_deepslate_covered"
+    }
+  }
+}

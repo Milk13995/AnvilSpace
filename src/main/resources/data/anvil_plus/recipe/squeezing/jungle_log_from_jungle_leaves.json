@@ -1,0 +1,14 @@
+{
+  "type": "anvilcraft:squeezing",
+  "anvil": {
+    "anvil": {
+      "blocks": "anvil_plus:heartwood_anvil"
+    }
+  },
+  "ingredient": {
+    "blocks": "minecraft:jungle_leaves"
+  },
+  "result": {
+    "block": "minecraft:jungle_log"
+  }
+}

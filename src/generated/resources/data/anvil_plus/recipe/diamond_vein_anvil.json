@@ -1,0 +1,24 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "A": {
+      "item": "minecraft:anvil"
+    },
+    "B": {
+      "item": "anvilcraft:brass_ingot"
+    },
+    "X": {
+      "item": "minecraft:diamond_ore"
+    }
+  },
+  "pattern": [
+    "BXB",
+    " A ",
+    "B B"
+  ],
+  "result": {
+    "count": 1,
+    "id": "anvil_plus:diamond_vein_anvil"
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "variants": {
+    "facing=east": {
+      "model": "anvil_plus:block/sakura_anvil",
+      "y": 90
+    },
+    "facing=north": {
+      "model": "anvil_plus:block/sakura_anvil"
+    },
+    "facing=south": {
+      "model": "anvil_plus:block/sakura_anvil",
+      "y": 180
+    },
+    "facing=west": {
+      "model": "anvil_plus:block/sakura_anvil",
+      "y": 270
+    }
+  }
+}

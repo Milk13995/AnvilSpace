@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:block/wall_inventory",
+  "textures": {
+    "wall": "anvil_plus:block/frosted_deepslate"
+  }
+}

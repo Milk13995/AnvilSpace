@@ -1,0 +1,8 @@
+{
+  "parent": "minecraft:block/outer_stairs",
+  "textures": {
+    "bottom": "minecraft:block/deepslate_top",
+    "side": "anvil_plus:block/scorching_deepslate_rim",
+    "top": "anvil_plus:block/scorching_deepslate_surface"
+  }
+}

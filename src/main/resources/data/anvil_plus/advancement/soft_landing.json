@@ -1,0 +1,23 @@
+{
+  "parent": "minecraft:adventure/root",
+  "display": {
+    "icon": {
+      "id": "anvilcraft:celestial_forging_anvil_portal"
+    },
+    "title": {
+      "translate": "advancements.anvil_plus.soft_landing.title"
+    },
+    "description": {
+      "translate": "advancements.anvil_plus.soft_landing.description"
+    },
+    "frame": "task",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false
+  },
+  "criteria": {
+    "land": {
+      "trigger": "minecraft:impossible"
+    }
+  }
+}

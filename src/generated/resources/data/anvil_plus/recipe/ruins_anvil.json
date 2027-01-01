@@ -1,0 +1,21 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "B": {
+      "item": "minecraft:cobbled_deepslate"
+    },
+    "T": {
+      "item": "minecraft:polished_deepslate"
+    }
+  },
+  "pattern": [
+    "TTT",
+    " B ",
+    "BBB"
+  ],
+  "result": {
+    "count": 1,
+    "id": "anvil_plus:ruins_anvil"
+  }
+}

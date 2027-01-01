@@ -1,0 +1,14 @@
+{
+  "type": "anvilcraft:squeezing",
+  "anvil": {
+    "anvil": {
+      "blocks": "anvil_plus:heartwood_anvil"
+    }
+  },
+  "ingredient": {
+    "blocks": "minecraft:cherry_leaves"
+  },
+  "result": {
+    "block": "minecraft:cherry_log"
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "type": "anvilcraft:special_celestial_body",
+  "name": "azure_planet",
+  "model": "planet_overworld",
+  "time": 37,
+  "space": 10,
+  "mass": 13,
+  "energy": 16,
+  "seed_items": ["minecraft:lapis_block"],
+  "atmosphere": "#FF48BAFF",
+  "liquid_coverage": "medium",
+  "magnetic_field": 2,
+  "rotation_speed": 4,
+  "axial_tilt": 18.0,
+  "resources": {
+    "minerals": [{"id": "minecraft:raw_copper", "weight": 10}],
+    "fluids": [{"id": "minecraft:water", "weight": 10}]
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "vertex": "anvil_plus:orbital_ring",
+  "fragment": "anvil_plus:orbital_ring",
+  "attributes": ["Position"],
+  "samplers": [],
+  "uniforms": [
+    {"name":"RayMatrix","type":"matrix4x4","count":16,"values":[1,0,0,0,0,1,0,0,0,0,1,0,0,0,0,1]},
+    {"name":"Horizon","type":"float","count":3,"values":[0.26,0.36,0.49]},
+    {"name":"Climate","type":"float","count":4,"values":[0,0,0,0]},
+    {"name":"SunDirection","type":"float","count":3,"values":[0.52,0.23,1.0]},
+    {"name":"Theme","type":"float","count":1,"values":[0]},
+    {"name":"Orbit","type":"float","count":1,"values":[0]}
+  ]
+}
+

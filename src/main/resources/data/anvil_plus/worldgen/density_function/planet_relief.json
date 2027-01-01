@@ -1,0 +1,44 @@
+{
+  "type": "minecraft:clamp",
+  "input": {
+    "type": "minecraft:add",
+    "argument1": {
+      "type": "minecraft:mul",
+      "argument1": 58,
+      "argument2": {
+        "type": "minecraft:noise",
+        "noise": "anvil_plus:planet_basins",
+        "xz_scale": 1.0,
+        "y_scale": 0.0
+      }
+    },
+    "argument2": {
+      "type": "minecraft:add",
+      "argument1": {
+        "type": "minecraft:mul",
+        "argument1": -36,
+        "argument2": {
+          "type": "minecraft:abs",
+          "argument": {
+            "type": "minecraft:noise",
+            "noise": "anvil_plus:planet_ridges",
+            "xz_scale": 1.0,
+            "y_scale": 0.0
+          }
+        }
+      },
+      "argument2": {
+        "type": "minecraft:mul",
+        "argument1": 9,
+        "argument2": {
+          "type": "minecraft:noise",
+          "noise": "anvil_plus:planet_scree",
+          "xz_scale": 1.0,
+          "y_scale": 0.0
+        }
+      }
+    }
+  },
+  "min": -82,
+  "max": 98
+}

@@ -1,0 +1,11 @@
+{
+  "type": "anvil_plus:deathly_planet",
+  "generator": {
+    "type": "minecraft:noise",
+    "settings": "anvil_plus:deathly_planet",
+    "biome_source": {
+      "type": "minecraft:fixed",
+      "biome": "anvil_plus:deathly_planet"
+    }
+  }
+}

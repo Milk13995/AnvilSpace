@@ -1,0 +1,8 @@
+{
+  "parent": "anvil_plus:block/template_frost_slab",
+  "textures": {
+    "bottom": "minecraft:block/deepslate_top",
+    "side": "anvil_plus:block/scorching_deepslate_rim",
+    "top": "anvil_plus:block/scorching_deepslate_surface"
+  }
+}

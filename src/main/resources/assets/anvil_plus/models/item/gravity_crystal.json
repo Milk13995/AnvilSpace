@@ -1,0 +1,4 @@
+{
+  "parent": "minecraft:item/generated",
+  "textures": { "layer0": "anvil_plus:item/gravity_crystal" }
+}

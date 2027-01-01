@@ -1,0 +1,7 @@
+{
+  "variants": {
+    "": {
+      "model": "anvil_plus:block/lava_spire"
+    }
+  }
+}

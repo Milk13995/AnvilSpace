@@ -1,0 +1,10 @@
+{
+  "variants": {
+    "covered=false": {
+      "model": "anvil_plus:block/scorching_deepslate"
+    },
+    "covered=true": {
+      "model": "anvil_plus:block/scorching_deepslate_covered"
+    }
+  }
+}

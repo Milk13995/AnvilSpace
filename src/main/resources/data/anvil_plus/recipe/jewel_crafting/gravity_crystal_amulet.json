@@ -1,0 +1,8 @@
+{
+  "type": "anvilcraft:jewel_crafting",
+  "ingredients": [
+    { "tag": "c:ingots/silver" },
+    { "item": "anvil_plus:gravity_crystal" }
+  ],
+  "result": { "count": 1, "id": "anvil_plus:gravity_crystal_amulet" }
+}

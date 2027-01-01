@@ -1,0 +1,14 @@
+{
+  "type": "anvilcraft:squeezing",
+  "anvil": {
+    "anvil": {
+      "blocks": "anvil_plus:apiary_anvil"
+    }
+  },
+  "ingredient": {
+    "blocks": "minecraft:hay_block"
+  },
+  "result": {
+    "block": "minecraft:honeycomb_block"
+  }
+}

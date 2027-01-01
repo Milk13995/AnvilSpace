@@ -1,0 +1,13 @@
+{
+  "variants": {
+    "type=bottom": {
+      "model": "anvil_plus:block/frosted_deepslate_slab"
+    },
+    "type=double": {
+      "model": "anvil_plus:block/frosted_deepslate"
+    },
+    "type=top": {
+      "model": "anvil_plus:block/frosted_deepslate_slab_top"
+    }
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "B": {
+      "tag": "minecraft:planks"
+    },
+    "T": {
+      "tag": "minecraft:logs"
+    }
+  },
+  "pattern": [
+    "TTT",
+    " B ",
+    "BBB"
+  ],
+  "result": {
+    "count": 1,
+    "id": "anvil_plus:heartwood_anvil"
+  }
+}
